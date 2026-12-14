@@ -1,0 +1,2446 @@
+<!DOCTYPE html>
+<html lang="en"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNzcwNTIyNDE4NTM0NjM4OTYzMyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2Y1M2Y0MDA4YWQwNjhmYjdfaW5kZXguaHRtbC0yMjgifSwiZXhwIjoxNzk3Mjc0NDczLCJpYXQiOjE3OTcyNzA4NzMsImFsZyI6IlJTMjU2In0.evF7QSL0sU9cssBvAoAPRMySnX0Kxjcz_lnhdr3c567GZHGQmM0T6EmqpgJ2iaZpcfR1U42qaUSGi4jCg-5sZJKj5WE6-IytBCdvH_nCezYKKFsvS2AGiW5iLUpY5JFsWi4NnSnCqA32VXgTpnYYBX4wq0x3l4wIU0inTaQLvxSZ4OJ-4A2rxT4LNoCRHtjS-Jbi0TiWgQyvLSzc0GaoyQwwMM1yclUqtpv7F1D50h79BALFjkaPwF41Q-5g7L056VsBpo830-_bHZhuchpZ8BuE79u6vM0UMKHQkLfFy0QsmStNQV8xQpY0wmjwyMXKO1sZvcR58TE09c6A7hzI6g","c_f53f4008ad068fb7_index.html-228")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3.5-flash-lite","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview","gemini-3.8-flash"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flics by big hunner — Photography Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    // Global image fallback handler defined early in <head> so inline onerror never throws
+    window.handleImageError = function (img) {
+      if (!img) return;
+      img.onerror = null;
+      img.src = 'https://placehold.co/1200x800/09090b/ff6b00?text=Flics+by+big+hunner';
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Camera Flash Animation */
+    @keyframes cameraFlash {
+      0% { opacity: 0; }
+      12% { opacity: 1; }
+      35% { opacity: 0.92; }
+      100% { opacity: 0; }
+    }
+
+    .flash-active {
+      animation: cameraFlash 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Subtle Lens Glass Reflections */
+    .lens-glass {
+      background:
+        radial-gradient(circle at 30% 28%, rgba(56, 189, 248, 0.35) 0%, transparent 28%),
+        radial-gradient(circle at 72% 74%, rgba(168, 85, 247, 0.25) 0%, transparent 32%),
+        radial-gradient(circle at 50% 50%, #090d16 0%, #02040a 65%, #000000 100%);
+      box-shadow:
+        inset 0 0 28px rgba(0, 0, 0, 0.95),
+        inset 0 2px 6px rgba(255, 255, 255, 0.15);
+    }
+
+    /* Camera Grip Texture */
+    .camera-grip {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0);
+      background-size: 6px 6px;
+    }
+
+    /* Green Shutter Button Pulse */
+    @keyframes shutterGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55), 0 6px 14px rgba(0, 0, 0, 0.6); }
+      50% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0), 0 6px 14px rgba(0, 0, 0, 0.6); }
+    }
+
+    .shutter-btn {
+      animation: shutterGlow 2.4s infinite;
+      transition: transform 0.12s ease, background-color 0.2s ease;
+    }
+
+    .shutter-btn:active {
+      transform: translateY(3px) scale(0.96);
+    }
+
+    /* Canon EOS Rear LCD Bezel & Screen */
+    .canon-lcd-bezel {
+      background: linear-gradient(160deg, #27272a 0%, #141416 45%, #0c0c0e 100%);
+      box-shadow:
+        0 25px 60px -15px rgba(0, 0, 0, 0.85),
+        inset 0 1px 1px rgba(255, 255, 255, 0.12);
+    }
+
+    .canon-lcd-screen {
+      background: radial-gradient(circle at 50% 0%, #1f2229 0%, #111318 100%);
+      box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.85);
+    }
+
+    .canon-folder-row {
+      background: rgba(24, 26, 32, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.2s ease;
+    }
+
+    .canon-folder-row:hover {
+      border-color: #ff6b00;
+      background: rgba(34, 37, 46, 0.98);
+      transform: translateX(3px);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.inset-y-0{top:0px;bottom:0px}.bottom-0{bottom:0px}.bottom-2\.5{bottom:0.625rem}.bottom-3{bottom:0.75rem}.bottom-5{bottom:1.25rem}.left-0{left:0px}.left-1\/2{left:50%}.left-3{left:0.75rem}.right-3{right:0.75rem}.top-2\.5{top:0.625rem}.top-3{top:0.75rem}.z-10{z-index:10}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.ml-1{margin-left:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-0\.5{margin-top:0.125rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-0\.5{height:0.125rem}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-2{height:0.5rem}.h-28{height:7rem}.h-3\.5{height:0.875rem}.h-3\/4{height:75%}.h-4{height:1rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-\[1px\]{height:1px}.h-full{height:100%}.max-h-\[54vh\]{max-height:54vh}.min-h-screen{min-height:100vh}.w-0\.5{width:0.125rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-11\/12{width:91.666667%}.w-14{width:3.5rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-28{width:7rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-40{width:10rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-evenly{justify-content:space-evenly}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.gap-3\.5{gap:0.875rem}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[1px\]{border-radius:1px}.rounded-\[2rem\]{border-radius:2rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-sm{border-radius:0.125rem}.rounded-xl{border-radius:0.75rem}.rounded-b-md{border-bottom-right-radius:0.375rem;border-bottom-left-radius:0.375rem}.rounded-r-sm{border-top-right-radius:0.125rem;border-bottom-right-radius:0.125rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.rounded-t-md{border-top-left-radius:0.375rem;border-top-right-radius:0.375rem}.rounded-t-sm{border-top-left-radius:0.125rem;border-top-right-radius:0.125rem}.rounded-t-xl{border-top-left-radius:0.75rem;border-top-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-x{border-left-width:1px;border-right-width:1px}.border-x-2{border-left-width:2px;border-right-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-2{border-left-width:2px}.border-r{border-right-width:1px}.border-r-2{border-right-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-\[\#ff6b00\]{--tw-border-opacity:1;border-color:rgb(255 107 0 / var(--tw-border-opacity, 1))}.border-\[\#ff6b00\]\/40{border-color:rgb(255 107 0 / 0.4)}.border-\[\#ff6b00\]\/50{border-color:rgb(255 107 0 / 0.5)}.border-\[\#ff6b00\]\/60{border-color:rgb(255 107 0 / 0.6)}.border-\[\#ff6b00\]\/80{border-color:rgb(255 107 0 / 0.8)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/50{border-color:rgb(16 185 129 / 0.5)}.border-red-300\/40{border-color:rgb(252 165 165 / 0.4)}.border-red-400\/40{border-color:rgb(248 113 113 / 0.4)}.border-sky-400\/40{border-color:rgb(56 189 248 / 0.4)}.border-sky-400\/50{border-color:rgb(56 189 248 / 0.5)}.border-sky-500\/30{border-color:rgb(14 165 233 / 0.3)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-zinc-300\/80{border-color:rgb(212 212 216 / 0.8)}.border-zinc-400{--tw-border-opacity:1;border-color:rgb(161 161 170 / var(--tw-border-opacity, 1))}.border-zinc-500{--tw-border-opacity:1;border-color:rgb(113 113 122 / var(--tw-border-opacity, 1))}.border-zinc-600{--tw-border-opacity:1;border-color:rgb(82 82 91 / var(--tw-border-opacity, 1))}.border-zinc-600\/50{border-color:rgb(82 82 91 / 0.5)}.border-zinc-600\/60{border-color:rgb(82 82 91 / 0.6)}.border-zinc-600\/80{border-color:rgb(82 82 91 / 0.8)}.border-zinc-700{--tw-border-opacity:1;border-color:rgb(63 63 70 / var(--tw-border-opacity, 1))}.border-zinc-700\/60{border-color:rgb(63 63 70 / 0.6)}.border-zinc-700\/70{border-color:rgb(63 63 70 / 0.7)}.border-zinc-700\/80{border-color:rgb(63 63 70 / 0.8)}.border-zinc-700\/90{border-color:rgb(63 63 70 / 0.9)}.border-zinc-800{--tw-border-opacity:1;border-color:rgb(39 39 42 / var(--tw-border-opacity, 1))}.border-zinc-800\/80{border-color:rgb(39 39 42 / 0.8)}.border-zinc-950{--tw-border-opacity:1;border-color:rgb(9 9 11 / var(--tw-border-opacity, 1))}.bg-\[\#ff6b00\]{--tw-bg-opacity:1;background-color:rgb(255 107 0 / var(--tw-bg-opacity, 1))}.bg-\[\#ff6b00\]\/15{background-color:rgb(255 107 0 / 0.15)}.bg-\[\#ff6b00\]\/20{background-color:rgb(255 107 0 / 0.2)}.bg-amber-50\/90{background-color:rgb(255 251 235 / 0.9)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-black\/90{background-color:rgb(0 0 0 / 0.9)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-red-500\/85{background-color:rgb(239 68 68 / 0.85)}.bg-sky-400\/20{background-color:rgb(56 189 248 / 0.2)}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-zinc-300\/70{background-color:rgb(212 212 216 / 0.7)}.bg-zinc-400{--tw-bg-opacity:1;background-color:rgb(161 161 170 / var(--tw-bg-opacity, 1))}.bg-zinc-700{--tw-bg-opacity:1;background-color:rgb(63 63 70 / var(--tw-bg-opacity, 1))}.bg-zinc-800{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.bg-zinc-900{--tw-bg-opacity:1;background-color:rgb(24 24 27 / var(--tw-bg-opacity, 1))}.bg-zinc-900\/90{background-color:rgb(24 24 27 / 0.9)}.bg-zinc-900\/95{background-color:rgb(24 24 27 / 0.95)}.bg-zinc-950{--tw-bg-opacity:1;background-color:rgb(9 9 11 / var(--tw-bg-opacity, 1))}.bg-zinc-950\/60{background-color:rgb(9 9 11 / 0.6)}.bg-zinc-950\/95{background-color:rgb(9 9 11 / 0.95)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-black\/95{--tw-gradient-from:rgb(0 0 0 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-950{--tw-gradient-from:#450a0a var(--tw-gradient-from-position);--tw-gradient-to:rgb(69 10 10 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-white{--tw-gradient-from:#fff var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-zinc-600{--tw-gradient-from:#52525b var(--tw-gradient-from-position);--tw-gradient-to:rgb(82 82 91 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-zinc-700{--tw-gradient-from:#3f3f46 var(--tw-gradient-from-position);--tw-gradient-to:rgb(63 63 70 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-zinc-800{--tw-gradient-from:#27272a var(--tw-gradient-from-position);--tw-gradient-to:rgb(39 39 42 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-zinc-950{--tw-gradient-from:#09090b var(--tw-gradient-from-position);--tw-gradient-to:rgb(9 9 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-black\/75{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(0 0 0 / 0.75) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-red-600{--tw-gradient-to:rgb(220 38 38 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #dc2626 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-zinc-100{--tw-gradient-to:rgb(244 244 245 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f4f4f5 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-zinc-500{--tw-gradient-to:rgb(113 113 122 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #71717a var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-zinc-800{--tw-gradient-to:rgb(39 39 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #27272a var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-zinc-900{--tw-gradient-to:rgb(24 24 27 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #18181b var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-emerald-600{--tw-gradient-to:#059669 var(--tw-gradient-to-position)}.to-red-950{--tw-gradient-to:#450a0a var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.to-zinc-300{--tw-gradient-to:#d4d4d8 var(--tw-gradient-to-position)}.to-zinc-700{--tw-gradient-to:#3f3f46 var(--tw-gradient-to-position)}.to-zinc-900{--tw-gradient-to:#18181b var(--tw-gradient-to-position)}.to-zinc-950{--tw-gradient-to:#09090b var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.p-0\.5{padding:0.125rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.pb-1{padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pb-2\.5{padding-bottom:0.625rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pr-1{padding-right:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-3\.5{padding-top:0.875rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[7px\]{font-size:7px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-\[0\.22em\]{letter-spacing:0.22em}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#ff6b00\]{--tw-text-opacity:1;color:rgb(255 107 0 / var(--tw-text-opacity, 1))}.text-\[\#ff8124\]{--tw-text-opacity:1;color:rgb(255 129 36 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-400\/80{color:rgb(52 211 153 / 0.8)}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-zinc-100{--tw-text-opacity:1;color:rgb(244 244 245 / var(--tw-text-opacity, 1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.text-zinc-600{--tw-text-opacity:1;color:rgb(82 82 91 / var(--tw-text-opacity, 1))}.text-zinc-950{--tw-text-opacity:1;color:rgb(9 9 11 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.placeholder-zinc-500::placeholder{--tw-placeholder-opacity:1;color:rgb(113 113 122 / var(--tw-placeholder-opacity, 1))}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_10px_rgba\(239\2c 68\2c 68\2c 0\.85\)\]{--tw-shadow:0 0 10px rgba(239,68,68,0.85);--tw-shadow-colored:0 0 10px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_6px_rgba\(220\2c 38\2c 38\2c 0\.6\)\]{--tw-shadow:0 0 6px rgba(220,38,38,0.6);--tw-shadow-colored:0 0 6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_15px_35px_rgba\(0\2c 0\2c 0\2c 0\.95\)\]{--tw-shadow:0 15px 35px rgba(0,0,0,0.95);--tw-shadow-colored:0 15px 35px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_25px_70px_-15px_rgba\(0\2c 0\2c 0\2c 0\.9\)\]{--tw-shadow:0 25px 70px -15px rgba(0,0,0,0.9);--tw-shadow-colored:0 25px 70px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_45px_rgba\(255\2c 255\2c 255\2c 1\)\]{--tw-shadow:0 0 45px rgba(255,255,255,1);--tw-shadow-colored:0 0 45px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.blur-\[1px\]{--tw-blur:blur(1px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-emerald-500 *::selection{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.selection\:text-zinc-950 *::selection{--tw-text-opacity:1;color:rgb(9 9 11 / var(--tw-text-opacity, 1))}.selection\:bg-emerald-500::selection{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.selection\:text-zinc-950::selection{--tw-text-opacity:1;color:rgb(9 9 11 / var(--tw-text-opacity, 1))}.hover\:border-\[\#ff6b00\]:hover{--tw-border-opacity:1;border-color:rgb(255 107 0 / var(--tw-border-opacity, 1))}.hover\:bg-\[\#ff6b00\]:hover{--tw-bg-opacity:1;background-color:rgb(255 107 0 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#ff6b00\]\/25:hover{background-color:rgb(255 107 0 / 0.25)}.hover\:bg-\[\#ff8124\]:hover{--tw-bg-opacity:1;background-color:rgb(255 129 36 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/25:hover{background-color:rgb(16 185 129 / 0.25)}.hover\:bg-zinc-700:hover{--tw-bg-opacity:1;background-color:rgb(63 63 70 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-800:hover{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.hover\:from-emerald-300:hover{--tw-gradient-from:#6ee7b7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(110 231 183 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-emerald-500:hover{--tw-gradient-to:#10b981 var(--tw-gradient-to-position)}.hover\:text-zinc-200:hover{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.hover\:text-zinc-950:hover{--tw-text-opacity:1;color:rgb(9 9 11 / var(--tw-text-opacity, 1))}.focus\:border-\[\#ff6b00\]:focus{--tw-border-opacity:1;border-color:rgb(255 107 0 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-emerald-400\/40:focus{--tw-ring-color:rgb(52 211 153 / 0.4)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:ml-2{margin-left:0.5rem}.sm\:block{display:block}.sm\:inline{display:inline}.sm\:flex{display:flex}.sm\:aspect-\[16\/10\]{aspect-ratio:16/10}.sm\:h-12{height:3rem}.sm\:h-16{height:4rem}.sm\:h-36{height:9rem}.sm\:h-60{height:15rem}.sm\:h-8{height:2rem}.sm\:w-16{width:4rem}.sm\:w-20{width:5rem}.sm\:w-24{width:6rem}.sm\:w-32{width:8rem}.sm\:w-36{width:9rem}.sm\:w-44{width:11rem}.sm\:w-52{width:13rem}.sm\:w-60{width:15rem}.sm\:flex-row{flex-direction:row}.sm\:flex-col{flex-direction:column}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:gap-3{gap:0.75rem}.sm\:gap-3\.5{gap:0.875rem}.sm\:gap-4{gap:1rem}.sm\:p-3{padding:0.75rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-12{padding-left:3rem;padding-right:3rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-right{text-align:right}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-\[10px\]{font-size:10px}.sm\:text-\[9px\]{font-size:9px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}</style></head>
+<body class="min-h-screen flex flex-col justify-between bg-zinc-950 text-zinc-100 selection:bg-emerald-500 selection:text-zinc-950">
+
+  <!-- Full-Screen Camera Flash Overlay -->
+  <div id="flash-overlay" class="fixed inset-0 bg-white pointer-events-none opacity-0 z-50"></div>
+
+  <!-- Non-blocking Toast Notification -->
+  <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 items-center gap-2 px-4 py-2.5 rounded-full bg-zinc-900/95 border border-zinc-700 text-xs sm:text-sm text-zinc-100 shadow-2xl backdrop-blur-md hidden">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-message">Building GitHub-ready flics-by-big-hunner-github.zip...</span>
+  </div>
+
+  <!-- Minimal Top Navigation Header -->
+  <header class="w-full max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-2 flex items-center justify-between">
+    <button <!--="" step="" breadcrumb="" indicator="" +="" export="" zip="" button="" --="">
+    <div class="flex items-center gap-2 text-xs font-mono-tech text-zinc-500">
+      </div></button><button onclick="goToScreen('camera')" id="nav-dot-camera" class="px-2.5 py-1 rounded-full bg-zinc-800 text-emerald-400 font-semibold transition-colors cursor-pointer">
+        01 CAM
+      </button>
+      <span>/</span>
+      <button onclick="goToScreen('folders')" id="nav-dot-folders" class="px-2.5 py-1 rounded-full text-zinc-500 hover:text-zinc-200 transition-colors cursor-pointer">
+        02 FOLDERS
+      </button>
+      <span>/</span>
+      <button onclick="goToScreen('viewer')" id="nav-dot-viewer" class="px-2.5 py-1 rounded-full text-zinc-500 hover:text-zinc-200 transition-colors cursor-pointer">
+        03 VIEW
+      </button>
+      <button onclick="exportPortfolioZip()" title="Package entire website and all saved photos into a .zip file" class="ml-1 sm:ml-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/50 text-emerald-400 font-bold transition-colors cursor-pointer">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"></path>
+        </svg>
+        <span>EXPORT .ZIP</span>
+      </button>
+    
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 flex items-center justify-center w-full max-w-6xl mx-auto px-4 sm:px-6 py-6">
+
+    <!-- =====================================================================
+         SCREEN 1: CAMERA BODY ("Flics by big hunner" + Left Green Shutter Button)
+         ===================================================================== -->
+    <section id="screen-camera" class="w-full max-w-3xl flex-col items-center flex">
+      <!-- Instruction Prompt -->
+      <div class="mb-6 text-center">
+        <p class="text-xs sm:text-sm font-mono-tech uppercase tracking-[0.2em] text-emerald-400 mb-1">
+          Interactive Camera Portfolio
+        </p>
+        <p class="text-zinc-400 text-xs sm:text-sm">
+          Press the <span class="text-emerald-400 font-semibold">green shutter button</span> to flash &amp; enter
+        </p>
+      </div>
+
+      <!-- Camera Silhouette Wrapper -->
+      <div class="relative w-full max-w-2xl">
+        <!-- Top Camera Deck: Left Green Shutter Button + Right Mode Dial & Viewfinder Hump -->
+        <div class="relative flex items-end justify-between px-6 sm:px-12">
+          <!-- Left Side: Green Shutter Button Assembly -->
+          <div class="flex flex-col items-center">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-emerald-400 mb-1.5 font-semibold">
+              Click Shutter
+            </span>
+            <button id="green-shutter-btn" onclick="triggerCameraFlash()" aria-label="Take photo and open portfolio folders" class="shutter-btn w-14 h-7 sm:w-16 sm:h-8 rounded-t-xl bg-gradient-to-b from-emerald-400 to-emerald-600 hover:from-emerald-300 hover:to-emerald-500 border-t-2 border-x-2 border-emerald-200 cursor-pointer focus:outline-none focus:ring-4 focus:ring-emerald-400/40">
+            </button>
+          </div>
+
+          <!-- Center/Right Canon Pentaprism Viewfinder Hump + Hot-Shoe Speedlite Flash -->
+          <div class="flex flex-col items-center">
+            <!-- Canon Speedlite External Flash Unit -->
+            <div class="flex flex-col items-center">
+              <!-- Speedlite Flash Head (Strobe Window) -->
+              <div id="camera-flash-bulb" class="w-28 sm:w-36 h-11 sm:h-12 rounded-t-xl rounded-b-md bg-gradient-to-b from-zinc-700 via-zinc-800 to-zinc-900 border-2 border-zinc-600 p-1.5 flex items-center justify-center shadow-xl transition-all duration-150">
+                <div class="w-full h-full rounded bg-gradient-to-b from-white via-zinc-100 to-zinc-300 border border-zinc-400 flex items-center justify-center relative overflow-hidden">
+                  <!-- Fresnel Strobe Ridges -->
+                  <div class="w-11/12 h-3/4 rounded-sm bg-amber-50/90 border border-zinc-300/80 flex flex-col justify-evenly px-1">
+                    <div class="w-full h-[1px] bg-zinc-300/70"></div>
+                    <div class="w-full h-[1px] bg-zinc-300/70"></div>
+                    <div class="w-full h-[1px] bg-zinc-300/70"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- Speedlite Neck & Red IR AF-Assist Window -->
+              <div class="w-16 sm:w-20 h-6 bg-gradient-to-b from-zinc-800 to-zinc-900 border-x border-zinc-600 flex flex-col items-center justify-center gap-1">
+                <span class="text-[7px] font-sans font-extrabold tracking-wider text-zinc-300 uppercase">SPEEDLITE</span>
+                <div class="w-8 h-2 rounded-sm bg-gradient-to-r from-red-950 via-red-600 to-red-950 border border-red-400/40 shadow-[0_0_6px_rgba(220,38,38,0.6)]"></div>
+              </div>
+              <!-- Hot-Shoe Locking Foot -->
+              <div class="w-20 sm:w-24 h-2 bg-zinc-700 border-t border-x border-zinc-500 rounded-t-sm"></div>
+            </div>
+
+            <!-- Canon Pentaprism Viewfinder Hump -->
+            <!-- Pentaprism Viewfinder Hump -->
+            <div class="w-40 sm:w-52 bg-gradient-to-b from-zinc-700 via-zinc-800 to-zinc-900 rounded-t-2xl border-t border-x border-zinc-600/60 px-3 pt-2 pb-2 flex flex-col items-center justify-center shadow-lg">
+              <span class="text-[9px] sm:text-[10px] font-mono-tech font-bold tracking-widest text-zinc-300 uppercase">HUNNER OPTICS</span>
+            </div>
+          </div>
+
+          <!-- Right Side Mode Dial -->
+          <div class="hidden sm:flex items-center gap-2 pb-1">
+            <div class="w-10 h-4 rounded-t-md bg-zinc-700 border-t border-x border-zinc-500 flex items-center justify-center">
+              <div class="w-6 h-0.5 bg-zinc-400"></div>
+            </div>
+            <div class="w-11 h-5 rounded-t-md bg-gradient-to-r from-zinc-600 via-zinc-500 to-zinc-700 border-t border-x border-zinc-400 flex items-center justify-center">
+              <span class="text-[9px] font-mono-tech font-bold text-zinc-950">P</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Camera Body Chassis -->
+        <div class="relative w-full bg-gradient-to-b from-zinc-800 via-zinc-900 to-zinc-950 rounded-3xl border border-zinc-700/80 shadow-[0_25px_70px_-15px_rgba(0,0,0,0.9)] p-5 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 overflow-hidden">
+
+          <!-- Left Handgrip Texture -->
+          <div class="camera-grip hidden sm:block absolute inset-y-0 left-0 w-28 bg-zinc-950/60 border-r border-zinc-800/80"></div>
+
+          <!-- Left Side: Focus Assist Lamp & Grip Badge -->
+          <div class="relative z-10 flex sm:flex-col items-center gap-2.5 sm:w-32">
+            <!-- Red AF Assist LED -->
+            <div class="w-3.5 h-3.5 rounded-full bg-red-500/85 shadow-[0_0_10px_rgba(239,68,68,0.85)] border border-red-300/40"></div>
+            <span class="text-[10px] font-mono-tech text-zinc-400 tracking-wider uppercase">AF-ILLUM</span>
+          </div>
+
+          <!-- Center Decorative Camera Lens (Non-clickable) -->
+          <div class="relative z-10 flex items-center justify-center select-none">
+            <div class="w-48 h-48 sm:w-60 sm:h-60 rounded-full bg-gradient-to-tr from-zinc-950 via-zinc-800 to-zinc-700 p-3 shadow-[0_15px_35px_rgba(0,0,0,0.95)] border border-zinc-600/50 flex items-center justify-center">
+              <!-- Focus Ring Knurling -->
+              <div class="w-full h-full rounded-full border-4 border-dashed border-zinc-700/70 p-2.5 flex items-center justify-center">
+                <!-- Lens Barrel Specs -->
+                <div class="w-full h-full rounded-full bg-zinc-950 border border-zinc-800 p-3 flex flex-col items-center justify-center relative">
+                  <span class="absolute top-2.5 text-[8px] sm:text-[9px] font-mono-tech tracking-[0.22em] text-zinc-400 uppercase">
+                    PRIME LENS • 50MM 1:1.4
+                  </span>
+
+                  <!-- Inner Glass Element -->
+                  <div class="lens-glass w-28 h-28 sm:w-36 sm:h-36 rounded-full border-2 border-sky-500/30 flex items-center justify-center relative overflow-hidden">
+                    <!-- Aperture Blades Hint -->
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-zinc-700/60 bg-black/90 flex items-center justify-center">
+                      <div class="w-4 h-4 rounded-full bg-sky-400/20 blur-[1px]"></div>
+                    </div>
+                  </div>
+
+                  <span class="absolute bottom-2.5 text-[8px] sm:text-[9px] font-mono-tech tracking-[0.2em] text-emerald-400/80 uppercase">
+                    OPTICAL STABILIZER
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side: "Flics by big hunner" Branding & Model Badge -->
+          <div class="relative z-10 flex flex-col items-center sm:items-end text-center sm:text-right sm:w-44">
+            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-mono-tech text-[10px] tracking-widest uppercase mb-2">
+              DIGITAL PRO
+            </span>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight">
+              Flics by<br class="hidden sm:inline"> big hunner
+            </h1>
+            <p class="text-[11px] font-mono-tech text-zinc-400 mt-1.5">
+              MARK IV • FULL FRAME
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================================
+         SCREEN 2: CANON EOS REAR LCD — "P Portfolio Mode" & FOLDERS
+         ===================================================================== -->
+    <section id="screen-folders" class="w-full max-w-4xl flex-col items-center hidden">
+      <!-- Canon EOS Rear LCD Hardware Bezel -->
+      <div class="canon-lcd-bezel w-full rounded-[2rem] border border-zinc-700/90 p-4 sm:p-6">
+        <!-- Top Canon Camera Hardware Bar -->
+        <div class="flex items-center justify-between px-2 pb-3 text-[11px] font-mono-tech text-zinc-400">
+          <div class="flex items-center gap-3">
+            <button onclick="goToScreen('camera')" class="px-3 py-1 rounded-full bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-zinc-600/80 font-semibold transition-colors cursor-pointer">
+              MENU ◀ CAM
+            </button>
+            <span class="hidden sm:inline text-zinc-500">INFO.</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-[10px] text-zinc-300">EOS R5</span>
+          </div>
+
+          <div class="flex items-center gap-2 text-zinc-500">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span>CARD 1</span>
+          </div>
+        </div>
+
+        <!-- Recessed Canon LCD Display Panel -->
+        <div class="canon-lcd-screen rounded-2xl border-2 border-zinc-950 p-4 sm:p-7">
+          <!-- Canon Top OSD Telemetry Bar: "P Portfolio Mode" -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-zinc-800">
+            <div class="flex items-center gap-3">
+              <!-- Classic Canon Program AE 'P' Badge -->
+              <div class="w-10 h-10 rounded-lg bg-white text-zinc-950 flex items-center justify-center font-extrabold text-2xl shadow">
+                P
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white">
+                    Portfolio Mode
+                  </h2>
+                  <span class="px-2 py-0.5 rounded bg-[#ff6b00]/20 border border-[#ff6b00]/50 text-[#ff6b00] font-mono-tech text-[10px] font-bold uppercase">
+                    Q-MENU
+                  </span>
+                </div>
+                <p class="text-xs font-mono-tech text-zinc-400">
+                  SELECT DIRECTORY • LOCK OR ADD FOLDERS
+                </p>
+              </div>
+            </div>
+
+            <!-- Canon Top-Right Status Indicators (+ New Folder, ISO, SD Card, Battery) -->
+            <div class="flex items-center gap-2.5 sm:gap-3 text-xs font-mono-tech">
+              <button id="toggle-new-folder-btn" onclick="toggleNewFolderDrawer()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-[#ff6b00]/15 hover:bg-[#ff6b00]/25 border border-[#ff6b00]/60 text-[#ff8124] font-bold text-[11px] uppercase tracking-wider transition-colors cursor-pointer">
+                <span>+ NEW FOLDER</span>
+              </button>
+              <div class="hidden sm:flex flex-col items-end">
+                <span class="text-[10px] text-zinc-400">ISO</span>
+                <span class="font-bold text-white">AUTO</span>
+              </div>
+              <div class="px-2.5 py-1 rounded bg-zinc-900 border border-zinc-700 text-zinc-200">
+                [SD] <span id="total-flics-badge" class="text-amber-400 font-bold">12</span>
+              </div>
+              <!-- Canon Green Battery Icon -->
+              <div class="flex items-center gap-0.5" title="Battery Full">
+                <div class="w-7 h-3.5 rounded-sm border border-zinc-400 p-0.5 flex gap-0.5">
+                  <span class="flex-1 bg-emerald-400 rounded-[1px]"></span>
+                  <span class="flex-1 bg-emerald-400 rounded-[1px]"></span>
+                  <span class="flex-1 bg-emerald-400 rounded-[1px]"></span>
+                </div>
+                <div class="w-0.5 h-1.5 bg-zinc-400 rounded-r-sm"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inline Canon EOS New Folder Creation Drawer -->
+          <div id="new-folder-drawer" class="hidden mb-4 p-4 rounded-xl bg-zinc-950/95 border border-[#ff6b00]/60 shadow-inner">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+              <div class="flex-1">
+                <label for="new-folder-name" class="block text-[10px] font-mono-tech uppercase tracking-widest text-[#ff8124] mb-1.5">
+                  CREATE NEW DIRECTORY • FOLDER NAME
+                </label>
+                <input id="new-folder-name" type="text" maxlength="28" placeholder="e.g., Night Street, Wildlife, Events..." onkeydown="if (event.key === 'Enter') { event.preventDefault(); createNewFolder(); }" class="w-full px-3.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:border-[#ff6b00] focus:outline-none text-sm text-white placeholder-zinc-500 font-sans">
+              </div>
+
+              <div>
+                <span class="block text-[10px] font-mono-tech uppercase tracking-widest text-zinc-400 mb-1.5">
+                  FOLDER ICON
+                </span>
+                <div id="folder-icon-picker" class="flex items-center gap-1.5">
+                  <button type="button" data-icon="camera" onclick="selectFolderIcon('camera')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-[#ff6b00]/20 border border-[#ff6b00] text-sm cursor-pointer" title="Camera">📷</button>
+                  <button type="button" data-icon="star" onclick="selectFolderIcon('star')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer" title="Featured">⭐</button>
+                  <button type="button" data-icon="night" onclick="selectFolderIcon('night')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer" title="Night">🌙</button>
+                  <button type="button" data-icon="sports" onclick="selectFolderIcon('sports')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer" title="Action / Sports">⚡</button>
+                  <button type="button" data-icon="wildlife" onclick="selectFolderIcon('wildlife')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer" title="Wildlife">🦅</button>
+                  <button type="button" data-icon="street" onclick="selectFolderIcon('street')" class="icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer" title="Street">🏙️</button>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="createNewFolder()" class="px-4 py-2 rounded-lg bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs uppercase tracking-wider transition-colors cursor-pointer">
+                  CREATE
+                </button>
+                <button type="button" onclick="toggleNewFolderDrawer(false)" class="px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 font-mono-tech text-xs uppercase cursor-pointer">
+                  CANCEL
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Canon Q-Menu Folder Rows Container -->
+          <div id="portfolio-folders-list" class="flex flex-col gap-3 sm:gap-3.5 max-h-[54vh] overflow-y-auto pr-1">
+            <div class="canon-folder-row rounded-xl px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-[#ff6b00] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z"></path>
+              </svg>
+                </div>
+                <div>
+                  <div class="flex items-center gap-2.5 flex-wrap">
+                    <h3 class="text-lg sm:text-xl font-bold text-white tracking-tight">Portrait Mode</h3>
+                    <span class="text-[11px] font-mono-tech font-semibold text-amber-300 bg-zinc-950 px-2 py-0.5 rounded border border-zinc-700">
+                      4 FLICS
+                    </span>
+                    
+                  </div>
+                  <p class="text-xs text-zinc-400 font-mono-tech mt-0.5">DIR-100 • Studio &amp; Natural Portraits</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="toggleFolderLock('portrait')" aria-label="Toggle lock for Portrait Mode" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 font-mono-tech font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">
+                  <span>🔓</span>
+                  <span>UNLOCKED</span>
+                </button>
+                
+                <button type="button" onclick="openFolder('portrait')" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-colors shadow cursor-pointer">
+                  <span>click here</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+              </div>
+            </div>
+          
+            <div class="canon-folder-row rounded-xl px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-[#ff6b00] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z"></path>
+              </svg>
+                </div>
+                <div>
+                  <div class="flex items-center gap-2.5 flex-wrap">
+                    <h3 class="text-lg sm:text-xl font-bold text-white tracking-tight">Landscape Mode</h3>
+                    <span class="text-[11px] font-mono-tech font-semibold text-amber-300 bg-zinc-950 px-2 py-0.5 rounded border border-zinc-700">
+                      4 FLICS
+                    </span>
+                    
+                  </div>
+                  <p class="text-xs text-zinc-400 font-mono-tech mt-0.5">DIR-101 • Wide-Angle Horizons &amp; Scenery</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="toggleFolderLock('landscape')" aria-label="Toggle lock for Landscape Mode" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 font-mono-tech font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">
+                  <span>🔓</span>
+                  <span>UNLOCKED</span>
+                </button>
+                
+                <button type="button" onclick="openFolder('landscape')" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-colors shadow cursor-pointer">
+                  <span>click here</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+              </div>
+            </div>
+          
+            <div class="canon-folder-row rounded-xl px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-[#ff6b00] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z"></path>
+              </svg>
+                </div>
+                <div>
+                  <div class="flex items-center gap-2.5 flex-wrap">
+                    <h3 class="text-lg sm:text-xl font-bold text-white tracking-tight">Vehicles</h3>
+                    <span class="text-[11px] font-mono-tech font-semibold text-amber-300 bg-zinc-950 px-2 py-0.5 rounded border border-zinc-700">
+                      4 FLICS
+                    </span>
+                    
+                  </div>
+                  <p class="text-xs text-zinc-400 font-mono-tech mt-0.5">DIR-102 • Automotive &amp; Rolling Shots</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="toggleFolderLock('vehicles')" aria-label="Toggle lock for Vehicles" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 font-mono-tech font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">
+                  <span>🔓</span>
+                  <span>UNLOCKED</span>
+                </button>
+                
+                <button type="button" onclick="openFolder('vehicles')" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-colors shadow cursor-pointer">
+                  <span>click here</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Classic Canon Exposure Meter & Shooting Mode Footer Bar -->
+          <div class="mt-5 pt-3.5 border-t border-zinc-800 flex flex-wrap items-center justify-between gap-3 text-[11px] font-mono-tech text-zinc-400">
+            <div class="flex items-center gap-3">
+              <span class="text-white font-bold">1/250</span>
+              <span class="text-white font-bold">F2.8</span>
+              <span class="hidden sm:inline text-zinc-400">-3..2..1..<span class="text-[#ff6b00] font-bold">0</span>..1..2..+3</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-zinc-900 border border-zinc-700 text-zinc-200">ONE-SHOT</span>
+              <span class="px-2 py-0.5 rounded bg-zinc-900 border border-zinc-700 text-zinc-200">RAW+L</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Canon Hardware Dial Markings -->
+        <div class="flex items-center justify-between px-3 pt-3 text-[10px] font-mono-tech text-zinc-500">
+          <span>[Q] QUICK CONTROL</span>
+          <span>Flics by big hunner</span>
+          <span>[SET] OPEN</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================================
+         SCREEN 3: CANON EOS PLAYBACK — SINGLE PHOTO VIEWER ("photos here")
+         ===================================================================== -->
+    <section id="screen-viewer" class="hidden w-full max-w-5xl flex-col items-center">
+      <!-- Canon EOS Rear LCD Hardware Bezel -->
+      <div class="canon-lcd-bezel w-full rounded-[2rem] border border-zinc-700/90 p-4 sm:p-6">
+        <!-- Top Canon Playback Header Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 px-2 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="px-2.5 py-1 rounded bg-zinc-900 border border-zinc-700 text-[#ff6b00] text-xs font-mono-tech font-bold uppercase">
+              FOLDER
+            </span>
+            <h2 id="viewer-folder-title" class="text-base sm:text-lg font-bold text-white">Portrait Mode</h2>
+            <span id="viewer-protected-badge" class="hidden items-center gap-1 px-2 py-0.5 rounded bg-sky-500/20 border border-sky-400/50 text-sky-300 text-[11px] font-mono-tech font-bold uppercase">
+              🔑 PROTECTED
+            </span>
+          </div>
+
+          <button onclick="goToScreen('folders')" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-800 hover:bg-zinc-700 border border-zinc-600/80 text-xs font-mono-tech font-semibold text-zinc-200 transition-colors cursor-pointer">
+            <span>◀</span>
+            <span>P Portfolio Mode</span>
+          </button>
+        </div>
+
+        <!-- Recessed Canon LCD Playback Screen -->
+        <div class="canon-lcd-screen rounded-2xl border-2 border-zinc-950 p-3 sm:p-5">
+          <!-- Canon Playback Info Strip -->
+          <div class="flex items-center justify-between text-xs font-mono-tech text-zinc-300 pb-2.5 px-1">
+            <div class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-300 font-bold">▶</span>
+              <span>100-0001</span>
+              <span class="hidden sm:inline text-zinc-500">•</span>
+              <span class="hidden sm:inline text-zinc-400">RAW+L</span>
+            </div>
+            <div id="viewer-counter" class="px-2.5 py-0.5 rounded bg-zinc-900 border border-zinc-700 text-[#ff6b00] font-bold">
+              1 / 4
+            </div>
+          </div>
+
+          <!-- Main Viewer Row: Left Arrow + "photos here" Box + Right Arrow -->
+          <div class="w-full flex items-center justify-center gap-2 sm:gap-4">
+            <!-- Left Arrow Button -->
+            <button id="prev-photo-btn" onclick="prevPhoto()" aria-label="Previous photo" class="shrink-0 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-zinc-900/95 hover:bg-[#ff6b00] text-zinc-100 hover:text-zinc-950 border border-zinc-700 hover:border-[#ff6b00] flex items-center justify-center shadow-lg transition-all active:scale-95 cursor-pointer focus:outline-none">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path>
+              </svg>
+            </button>
+
+            <!-- THE "photos here" VIEWFINDER BOX -->
+            <div id="photos-here-box" class="relative flex-1 max-w-3xl aspect-[4/3] sm:aspect-[16/10] rounded-2xl bg-black border-2 border-zinc-700/90 shadow-2xl overflow-hidden flex items-center justify-center select-none">
+
+              <!-- Canon Focus Frame Corner Brackets -->
+              <div class="pointer-events-none absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#ff6b00]/80 z-20"></div>
+              <div class="pointer-events-none absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-[#ff6b00]/80 z-20"></div>
+              <div class="pointer-events-none absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-[#ff6b00]/80 z-20"></div>
+              <div class="pointer-events-none absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-[#ff6b00]/80 z-20"></div>
+
+              <!-- Top-Center "photos here" Viewfinder Tag -->
+              <div class="absolute top-3 left-1/2 -translate-x-1/2 z-20 px-3 py-0.5 rounded bg-black/75 backdrop-blur-md border border-white/20 text-[11px] font-mono-tech tracking-widest uppercase text-zinc-200">
+                photos here
+              </div>
+
+              <!-- Empty Custom Folder Prompt Inside "photos here" Box -->
+              <div id="empty-folder-prompt" class="hidden relative z-20 flex-col items-center justify-center text-center px-6 py-8 max-w-md">
+                <div class="w-14 h-14 rounded-2xl bg-zinc-900/90 border border-zinc-700 flex items-center justify-center text-2xl mb-3 shadow-lg">
+                  📂
+                </div>
+                <p class="text-xs font-mono-tech uppercase tracking-widest text-[#ff8124] mb-1">
+                  NO FLICS IN DIRECTORY
+                </p>
+                <h3 id="empty-folder-heading" class="text-lg font-bold text-white mb-1.5">
+                  This folder is empty
+                </h3>
+                <p class="text-xs text-zinc-400 mb-5">
+                  Upload photos from your device to populate this folder.
+                </p>
+                <button type="button" onclick="document.getElementById('upload-photo-input').click()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs uppercase tracking-wider shadow-lg transition-colors cursor-pointer">
+                  <span>+ Add Photos Now</span>
+                </button>
+              </div>
+
+              <!-- Active Single Photo Display -->
+              <img id="active-photo-img" src="https://placehold.co/1200x800/09090b/ff6b00?text=Flics+by+big+hunner" alt="Portfolio photograph" class="w-full h-full object-contain transition-opacity duration-300 p-2 sm:p-3" onerror="handleImageError(this)">
+
+              <!-- Bottom Canon Playback Info & EXIF Overlay -->
+              <div id="active-photo-overlay" class="absolute bottom-0 inset-x-0 z-20 bg-gradient-to-t from-black/95 via-black/75 to-transparent px-4 sm:px-5 py-3.5 flex flex-wrap items-end justify-between gap-2">
+                <div>
+                  <h3 id="active-photo-title" class="text-sm sm:text-base font-bold text-white">Photo Title</h3>
+                  <p id="active-photo-caption" class="text-xs text-zinc-300">Shot by big hunner</p>
+                </div>
+                <span id="active-photo-exif" class="text-[11px] font-mono-tech text-[#ff6b00] bg-black/80 px-2.5 py-1 rounded border border-[#ff6b00]/40">
+                  50mm • f/1.8 • 1/500s
+                </span>
+              </div>
+            </div>
+
+            <!-- Right Arrow Button -->
+            <button id="next-photo-btn" onclick="nextPhoto()" aria-label="Next photo" class="shrink-0 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-zinc-900/95 hover:bg-[#ff6b00] text-zinc-100 hover:text-zinc-950 border border-zinc-700 hover:border-[#ff6b00] flex items-center justify-center shadow-lg transition-all active:scale-95 cursor-pointer focus:outline-none">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Canon Bezel Controls & Persistent Upload Bar -->
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 px-2">
+          <p class="text-xs text-zinc-400 font-mono-tech">
+            DIAL <span class="text-zinc-200">◀ / ▶</span> OR SWIPE TO BROWSE
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <!-- Folder Lock / Protect Toggle -->
+            <button id="viewer-lock-btn" onclick="toggleFolderLock(currentFolderKey)" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-mono-tech font-semibold text-zinc-200 transition-colors cursor-pointer">
+              <span id="viewer-lock-icon">🔓</span>
+              <span id="viewer-lock-label">UNLOCKED</span>
+            </button>
+
+            <!-- Upload Own Photos to Current Folder -->
+            <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#ff6b00]/15 hover:bg-[#ff6b00]/25 border border-[#ff6b00]/50 text-xs font-mono-tech font-semibold text-[#ff8124] cursor-pointer transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path>
+              </svg>
+              <span>+ Add Photos to Folder</span>
+              <input id="upload-photo-input" type="file" accept="image/*" multiple="" onchange="handleUserPhotoUpload(event)" class="hidden">
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="w-full max-w-6xl mx-auto px-4 sm:px-6 py-4 text-center text-xs text-zinc-600 font-mono-tech">
+    © <span id="year-span">2026</span> Flics by big hunner • All Rights Reserved
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year-span').textContent = new Date().getFullYear();
+
+    // =========================================================================
+    // DEFAULT PHOTOGRAPHY PORTFOLIO DATA (Organized into the 3 starter folders)
+    // =========================================================================
+    const FOLDER_ICONS = {
+      folder: null,
+      camera: '📷',
+      star: '⭐',
+      night: '🌙',
+      sports: '⚡',
+      wildlife: '🦅',
+      street: '🏙️',
+    };
+
+    const DEFAULT_FOLDERS = {
+      portrait: {
+        label: 'Portrait Mode',
+        subtitle: 'Studio & Natural Portraits',
+        icon: 'folder',
+        isCustomFolder: false,
+        photos: [
+          {
+            url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85',
+            title: 'Golden Hour Gaze',
+            caption: 'Natural backlight portrait session',
+            exif: '85mm • f/1.4 • 1/800s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85',
+            title: 'Urban Contrast',
+            caption: 'Downtown street editorial portrait',
+            exif: '50mm • f/1.8 • 1/400s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1200&q=85',
+            title: 'Neon Reflections',
+            caption: 'After-hours moody studio lighting',
+            exif: '35mm • f/1.4 • 1/160s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=85',
+            title: 'Monochrome Soul',
+            caption: 'High-contrast classic portrait frame',
+            exif: '85mm • f/2.0 • 1/320s',
+            isCustom: false,
+          },
+        ],
+      },
+      landscape: {
+        label: 'Landscape Mode',
+        subtitle: 'Wide-Angle Horizons & Scenery',
+        icon: 'folder',
+        isCustomFolder: false,
+        photos: [
+          {
+            url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=85',
+            title: 'Yosemite Valley Mist',
+            caption: 'Early dawn light breaking over granite cliffs',
+            exif: '24mm • f/8.0 • 1/125s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=85',
+            title: 'Ridge Above the Clouds',
+            caption: 'High-altitude summit panorama at sunset',
+            exif: '16mm • f/11 • 1/60s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=85',
+            title: 'Emerald Pine Fog',
+            caption: 'Morning fog drifting through mountain pines',
+            exif: '35mm • f/5.6 • 1/200s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85',
+            title: 'Pacific Horizon',
+            caption: 'Long exposure coastal tide at dusk',
+            exif: '24mm • f/14 • 2.5s',
+            isCustom: false,
+          },
+        ],
+      },
+      vehicles: {
+        label: 'Vehicles',
+        subtitle: 'Automotive & Rolling Shots',
+        icon: 'folder',
+        isCustomFolder: false,
+        photos: [
+          {
+            url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85',
+            title: 'Midnight GT',
+            caption: 'Low-angle dusk showcase & reflections',
+            exif: '35mm • f/2.0 • 1/250s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=85',
+            title: 'Trackside Apex',
+            caption: 'Crisp afternoon paddock detail shot',
+            exif: '50mm • f/2.8 • 1/1000s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85',
+            title: 'American Muscle',
+            caption: 'Bold curves and golden-hour chrome',
+            exif: '24mm • f/2.8 • 1/640s',
+            isCustom: false,
+          },
+          {
+            url: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85',
+            title: 'Street Spec',
+            caption: 'Nighttime garage session under sodium lights',
+            exif: '35mm • f/1.8 • 1/125s',
+            isCustom: false,
+          },
+        ],
+      },
+    };
+
+    // Deep clone defaults into working portfolio state
+    const portfolioFolders = JSON.parse(JSON.stringify(DEFAULT_FOLDERS));
+
+    // Active Application State
+    let currentScreen = 'camera';
+    let currentFolderKey = 'portrait';
+    let currentPhotoIndex = 0;
+    let isFlashing = false;
+    let selectedNewFolderIcon = 'camera';
+
+    // =========================================================================
+    // PERSISTENT CUSTOM FOLDERS & FOLDER LOCK STATE (localStorage)
+    // =========================================================================
+    const LOCK_STORAGE_KEY = 'FlicsByBigHunner_FolderLocks_v1';
+    const CUSTOM_FOLDERS_META_KEY = 'FlicsByBigHunner_CustomFolders_v1';
+    let folderLocks = {};
+
+    function loadCustomFoldersMetadata() {
+      try {
+        const raw = localStorage.getItem(CUSTOM_FOLDERS_META_KEY);
+        const list = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(list)) {
+          list.forEach((meta) => {
+            if (meta && meta.key && !portfolioFolders[meta.key]) {
+              portfolioFolders[meta.key] = {
+                label: meta.label || 'Custom Folder',
+                subtitle: meta.subtitle || 'Custom Directory',
+                icon: meta.icon || 'camera',
+                isCustomFolder: true,
+                photos: [],
+              };
+            }
+          });
+        }
+      } catch (err) {
+        console.warn('Could not load custom folder metadata:', err);
+      }
+    }
+
+    function saveCustomFoldersMetadata() {
+      try {
+        const customMeta = Object.keys(portfolioFolders)
+          .filter((key) => portfolioFolders[key].isCustomFolder)
+          .map((key) => ({
+            key,
+            label: portfolioFolders[key].label,
+            subtitle: portfolioFolders[key].subtitle,
+            icon: portfolioFolders[key].icon,
+          }));
+        localStorage.setItem(CUSTOM_FOLDERS_META_KEY, JSON.stringify(customMeta));
+      } catch (err) {
+        console.warn('Could not save custom folder metadata:', err);
+      }
+    }
+
+    function loadFolderLocks() {
+      try {
+        const raw = localStorage.getItem(LOCK_STORAGE_KEY);
+        folderLocks = raw ? JSON.parse(raw) : {};
+      } catch (err) {
+        folderLocks = {};
+      }
+    }
+
+    function saveFolderLocks() {
+      try {
+        localStorage.setItem(LOCK_STORAGE_KEY, JSON.stringify(folderLocks));
+      } catch (err) {
+        console.warn('Could not save folder locks:', err);
+      }
+    }
+
+    function isFolderLocked(folderKey) {
+      return Boolean(folderLocks[folderKey]);
+    }
+
+    function toggleFolderLock(folderKey) {
+      if (!folderKey || !portfolioFolders[folderKey]) return;
+      folderLocks[folderKey] = !folderLocks[folderKey];
+      saveFolderLocks();
+      renderPortfolioFolders();
+      if (currentScreen === 'viewer' && currentFolderKey === folderKey) {
+        renderActivePhoto();
+      }
+      const label = portfolioFolders[folderKey].label;
+      showToast(
+        folderLocks[folderKey]
+          ? `🔑 Locked "${label}" — deletions disabled`
+          : `🔓 Unlocked "${label}" — deletions enabled`
+      );
+    }
+
+    // =========================================================================
+    // NEW FOLDER CREATION & DELETION ON SCREEN 2
+    // =========================================================================
+    function toggleNewFolderDrawer(forceState) {
+      const drawer = document.getElementById('new-folder-drawer');
+      const input = document.getElementById('new-folder-name');
+      if (!drawer) return;
+      const shouldShow = typeof forceState === 'boolean' ? forceState : drawer.classList.contains('hidden');
+      if (shouldShow) {
+        drawer.classList.remove('hidden');
+        if (input) {
+          input.value = '';
+          setTimeout(() => input.focus(), 50);
+        }
+      } else {
+        drawer.classList.add('hidden');
+      }
+    }
+
+    function selectFolderIcon(iconKey) {
+      selectedNewFolderIcon = iconKey;
+      document.querySelectorAll('.icon-choice-btn').forEach((btn) => {
+        if (btn.getAttribute('data-icon') === iconKey) {
+          btn.className = 'icon-choice-btn px-2.5 py-2 rounded-lg bg-[#ff6b00]/20 border border-[#ff6b00] text-sm cursor-pointer';
+        } else {
+          btn.className = 'icon-choice-btn px-2.5 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm cursor-pointer';
+        }
+      });
+    }
+
+    function createNewFolder() {
+      const input = document.getElementById('new-folder-name');
+      const rawName = (input ? input.value : '').trim();
+      if (!rawName) {
+        showToast('Enter a folder name first');
+        if (input) input.focus();
+        return;
+      }
+
+      const duplicate = Object.values(portfolioFolders).some(
+        (f) => f.label.toLowerCase() === rawName.toLowerCase()
+      );
+      if (duplicate) {
+        showToast(`Folder "${rawName}" already exists`);
+        if (input) input.focus();
+        return;
+      }
+
+      const key = 'custom_' + Date.now();
+      portfolioFolders[key] = {
+        label: rawName,
+        subtitle: 'Custom Directory',
+        icon: selectedNewFolderIcon || 'camera',
+        isCustomFolder: true,
+        photos: [],
+      };
+
+      saveCustomFoldersMetadata();
+      renderPortfolioFolders();
+      toggleNewFolderDrawer(false);
+      showToast(`Created folder "${rawName}"`);
+    }
+
+    async function deleteCustomFolder(folderKey) {
+      const folder = portfolioFolders[folderKey];
+      if (!folder || !folder.isCustomFolder) return;
+
+      if (isFolderLocked(folderKey)) {
+        showToast(`🔑 "${folder.label}" is locked — unlock it first`);
+        return;
+      }
+
+      const removedLabel = folder.label;
+      delete portfolioFolders[folderKey];
+      delete folderLocks[folderKey];
+
+      saveCustomFoldersMetadata();
+      saveFolderLocks();
+      await deleteFolderFromDB(folderKey);
+
+      if (currentFolderKey === folderKey) {
+        currentFolderKey = 'portrait';
+        currentPhotoIndex = 0;
+      }
+
+      renderPortfolioFolders();
+      showToast(`Deleted folder "${removedLabel}"`);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderPortfolioFolders() {
+      const container = document.getElementById('portfolio-folders-list');
+      if (!container) return;
+
+      const keys = Object.keys(portfolioFolders);
+      let totalFlics = 0;
+
+      container.innerHTML = keys
+        .map((key, idx) => {
+          const folder = portfolioFolders[key];
+          const count = folder.photos.length;
+          totalFlics += count;
+          const locked = isFolderLocked(key);
+          const dirCode = `DIR-${100 + idx}`;
+          const emojiIcon = FOLDER_ICONS[folder.icon];
+
+          const iconHtml = emojiIcon
+            ? `<span class="text-lg leading-none">${emojiIcon}</span>`
+            : `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" />
+              </svg>`;
+
+          const lockBtnClass = locked
+            ? 'inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/60 text-sky-300 font-mono-tech font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer'
+            : 'inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 font-mono-tech font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer';
+
+          const deleteFolderBtnHtml = folder.isCustomFolder
+        ? `<button
+            type="button"
+            onclick="deleteCustomFolder('${key}')"
+            title="${locked ? 'Unlock folder to delete' : 'Delete custom folder'}"
+            class="inline-flex items-center justify-center px-2.5 py-2 rounded-lg border text-xs font-mono-tech transition-colors ${
+              locked
+                ? 'bg-zinc-900/40 border-zinc-800 text-zinc-600 cursor-not-allowed opacity-50'
+                : 'bg-red-500/15 hover:bg-red-500/25 border-red-500/40 text-red-300 cursor-pointer'
+            }">
+            🗑
+          </button>`
+        : '';
+
+          return `
+            <div class="canon-folder-row rounded-xl px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-[#ff6b00] shrink-0">
+                  ${iconHtml}
+                </div>
+                <div>
+                  <div class="flex items-center gap-2.5 flex-wrap">
+                    <h3 class="text-lg sm:text-xl font-bold text-white tracking-tight">${escapeHtml(folder.label)}</h3>
+                    <span class="text-[11px] font-mono-tech font-semibold text-amber-300 bg-zinc-950 px-2 py-0.5 rounded border border-zinc-700">
+                      ${count} ${count === 1 ? 'FLIC' : 'FLICS'}
+                    </span>
+                    ${
+                      folder.isCustomFolder
+                        ? '<span class="text-[10px] font-mono-tech font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/40 text-emerald-300">CUSTOM</span>'
+                        : ''
+                    }
+                  </div>
+                  <p class="text-xs text-zinc-400 font-mono-tech mt-0.5">${dirCode} • ${escapeHtml(folder.subtitle)}</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onclick="toggleFolderLock('${key}')"
+                  aria-label="Toggle lock for ${escapeHtml(folder.label)}"
+                  class="${lockBtnClass}">
+                  <span>${locked ? '🔑' : '🔓'}</span>
+                  <span>${locked ? 'LOCKED' : 'UNLOCKED'}</span>
+                </button>
+                ${deleteFolderBtnHtml}
+                <button
+                  type="button"
+                  onclick="openFolder('${key}')"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#ff6b00] hover:bg-[#ff8124] text-zinc-950 font-mono-tech font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-colors shadow cursor-pointer">
+                  <span>click here</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      const totalBadge = document.getElementById('total-flics-badge');
+      if (totalBadge) {
+        totalBadge.textContent = totalFlics;
+      }
+    }
+
+    // =========================================================================
+    // PERSISTENT INDEXEDDB + LOCALSTORAGE BACKUP FOR USER-UPLOADED PHOTOS
+    // =========================================================================
+    const DB_NAME = 'FlicsByBigHunnerDB';
+    const DB_VERSION = 1;
+    const STORE_NAME = 'customFolders';
+    const PHOTOS_BACKUP_KEY = 'FlicsByBigHunner_PhotosBackup_v1';
+
+    function openPortfolioDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) {
+          reject(new Error('IndexedDB not supported'));
+          return;
+        }
+        const request = indexedDB.open(DB_NAME, DB_VERSION);
+        request.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME, { keyPath: 'folderKey' });
+          }
+        };
+        request.onsuccess = (e) => resolve(e.target.result);
+        request.onerror = (e) => reject(e.target.error);
+      });
+    }
+
+    function savePhotosBackupToLocalStorage() {
+      try {
+        const backup = {};
+        Object.keys(portfolioFolders).forEach((key) => {
+          const custom = portfolioFolders[key].photos.filter((p) => p.isCustom);
+          if (custom.length > 0) {
+            backup[key] = custom;
+          }
+        });
+        localStorage.setItem(PHOTOS_BACKUP_KEY, JSON.stringify(backup));
+      } catch (err) {
+        // Ignore quota limits on very large sets; IndexedDB holds full capacity
+      }
+    }
+
+    function loadPhotosBackupFromLocalStorage() {
+      try {
+        const raw = localStorage.getItem(PHOTOS_BACKUP_KEY);
+        if (!raw) return;
+        const backup = JSON.parse(raw);
+        Object.keys(backup).forEach((key) => {
+          if (portfolioFolders[key] && Array.isArray(backup[key]) && backup[key].length > 0) {
+            portfolioFolders[key].photos = backup[key];
+          }
+        });
+      } catch (err) {
+        console.warn('Could not read localStorage photo backup:', err);
+      }
+    }
+
+    async function saveCustomPhotosToDB(folderKey) {
+      savePhotosBackupToLocalStorage();
+      try {
+        const db = await openPortfolioDB();
+        const customPhotos = portfolioFolders[folderKey].photos.filter((p) => p.isCustom);
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          const store = tx.objectStore(STORE_NAME);
+          if (customPhotos.length > 0) {
+            store.put({ folderKey, photos: customPhotos });
+          } else {
+            store.delete(folderKey);
+          }
+          tx.oncomplete = () => resolve();
+          tx.onerror = (e) => reject(e.target.error);
+        });
+      } catch (err) {
+        console.warn('Could not save photos to IndexedDB:', err);
+      }
+    }
+
+    async function saveAllFoldersToStorage() {
+      saveCustomFoldersMetadata();
+      saveFolderLocks();
+      savePhotosBackupToLocalStorage();
+      const keys = Object.keys(portfolioFolders);
+      for (const key of keys) {
+        await saveCustomPhotosToDB(key);
+      }
+    }
+
+    async function loadSavedPhotosFromDB() {
+      loadPhotosBackupFromLocalStorage();
+      renderPortfolioFolders();
+      try {
+        const db = await openPortfolioDB();
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const store = tx.objectStore(STORE_NAME);
+        const req = store.getAll();
+        req.onsuccess = () => {
+          const records = req.result || [];
+          records.forEach((record) => {
+            if (portfolioFolders[record.folderKey] && Array.isArray(record.photos) && record.photos.length > 0) {
+              portfolioFolders[record.folderKey].photos = record.photos;
+            }
+          });
+          savePhotosBackupToLocalStorage();
+          renderPortfolioFolders();
+          if (currentScreen === 'viewer') {
+            renderActivePhoto();
+          }
+        };
+      } catch (err) {
+        console.warn('Could not load saved photos from IndexedDB:', err);
+      }
+    }
+
+    // =========================================================================
+    // CAMERA SHUTTER SOUND EFFECT (Synthesized via Tone.js - No external files)
+    // =========================================================================
+    async function playShutterSound() {
+      try {
+        if (typeof Tone === 'undefined') return;
+        await Tone.start();
+        const noise = new Tone.NoiseSynth({
+          noise: { type: 'white' },
+          envelope: { attack: 0.002, decay: 0.06, sustain: 0 },
+        }).toDestination();
+        noise.volume.value = -10;
+        noise.triggerAttackRelease('32n');
+      } catch (err) {
+        // Silently ignore audio restrictions if blocked by browser policy
+      }
+    }
+
+    // =========================================================================
+    // SCREEN NAVIGATION & CAMERA FLASH TRANSITION
+    // =========================================================================
+    function goToScreen(screenName) {
+      currentScreen = screenName;
+
+      const screens = {
+        camera: document.getElementById('screen-camera'),
+        folders: document.getElementById('screen-folders'),
+        viewer: document.getElementById('screen-viewer'),
+      };
+
+      Object.keys(screens).forEach((key) => {
+        if (key === screenName) {
+          screens[key].classList.remove('hidden');
+          screens[key].classList.add('flex');
+        } else {
+          screens[key].classList.add('hidden');
+          screens[key].classList.remove('flex');
+        }
+      });
+
+      // Update top breadcrumb pill highlight
+      const dots = {
+        camera: document.getElementById('nav-dot-camera'),
+        folders: document.getElementById('nav-dot-folders'),
+        viewer: document.getElementById('nav-dot-viewer'),
+      };
+
+      Object.keys(dots).forEach((key) => {
+        if (key === screenName) {
+          dots[key].className = 'px-2.5 py-1 rounded-full bg-zinc-800 text-emerald-400 font-semibold transition-colors cursor-pointer';
+        } else {
+          dots[key].className = 'px-2.5 py-1 rounded-full text-zinc-500 hover:text-zinc-200 transition-colors cursor-pointer';
+        }
+      });
+
+      if (screenName === 'folders') {
+        renderPortfolioFolders();
+      } else if (screenName === 'viewer') {
+        renderActivePhoto();
+      }
+    }
+
+    function triggerCameraFlash() {
+      if (isFlashing) return;
+      isFlashing = true;
+
+      playShutterSound();
+
+      const flashOverlay = document.getElementById('flash-overlay');
+      const flashBulb = document.getElementById('camera-flash-bulb');
+
+      // Brighten the physical flash bulb on the camera body
+      if (flashBulb) {
+        flashBulb.classList.add('shadow-[0_0_45px_rgba(255,255,255,1)]', 'scale-110');
+      }
+
+      // Trigger full-screen white camera flash
+      flashOverlay.classList.remove('flash-active');
+      void flashOverlay.offsetWidth; // Force reflow
+      flashOverlay.classList.add('flash-active');
+
+      // Transition to Screen 2 ("P Portfolio Mode") at peak flash brightness
+      setTimeout(() => {
+        goToScreen('folders');
+      }, 210);
+
+      setTimeout(() => {
+        isFlashing = false;
+        if (flashBulb) {
+          flashBulb.classList.remove('shadow-[0_0_45px_rgba(255,255,255,1)]', 'scale-110');
+        }
+      }, 680);
+    }
+
+    // =========================================================================
+    // FOLDER SELECTION & SINGLE-PHOTO VIEWER LOGIC
+    // =========================================================================
+    function openFolder(folderKey) {
+      if (!portfolioFolders[folderKey]) return;
+      currentFolderKey = folderKey;
+      currentPhotoIndex = 0;
+
+      const folder = portfolioFolders[folderKey];
+      document.getElementById('viewer-folder-title').textContent = folder.label;
+
+      goToScreen('viewer');
+    }
+
+    function renderActivePhoto() {
+      const folder = portfolioFolders[currentFolderKey];
+      if (!folder) return;
+
+      const locked = isFolderLocked(currentFolderKey);
+      const imgEl = document.getElementById('active-photo-img');
+      const overlayEl = document.getElementById('active-photo-overlay');
+      const emptyPromptEl = document.getElementById('empty-folder-prompt');
+      const prevBtn = document.getElementById('prev-photo-btn');
+      const nextBtn = document.getElementById('next-photo-btn');
+
+      // Update Folder Lock UI in Screen 3 Viewer
+      const protectedBadge = document.getElementById('viewer-protected-badge');
+      const viewerLockBtn = document.getElementById('viewer-lock-btn');
+      const viewerLockIcon = document.getElementById('viewer-lock-icon');
+      const viewerLockLabel = document.getElementById('viewer-lock-label');
+
+      if (locked) {
+        protectedBadge.classList.remove('hidden');
+        protectedBadge.classList.add('inline-flex');
+        viewerLockIcon.textContent = '🔑';
+        viewerLockLabel.textContent = 'LOCKED';
+        viewerLockBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/60 text-xs font-mono-tech font-bold text-sky-300 transition-colors cursor-pointer';
+      } else {
+        protectedBadge.classList.add('hidden');
+        protectedBadge.classList.remove('inline-flex');
+        viewerLockIcon.textContent = '🔓';
+        viewerLockLabel.textContent = 'UNLOCKED';
+        viewerLockBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-mono-tech font-semibold text-zinc-200 transition-colors cursor-pointer';
+      }
+
+      // Handle Empty Custom Folder State inside "photos here" box
+      if (folder.photos.length === 0) {
+        imgEl.classList.add('hidden');
+        overlayEl.classList.add('hidden');
+        emptyPromptEl.classList.remove('hidden');
+        emptyPromptEl.classList.add('flex');
+        document.getElementById('empty-folder-heading').textContent = `"${folder.label}" is empty`;
+        document.getElementById('viewer-counter').textContent = '0 / 0';
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        prevBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        nextBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        return;
+      }
+
+      // Restore Photo Display when folder has photos
+      imgEl.classList.remove('hidden');
+      overlayEl.classList.remove('hidden');
+      emptyPromptEl.classList.add('hidden');
+      emptyPromptEl.classList.remove('flex');
+      prevBtn.disabled = false;
+      nextBtn.disabled = false;
+      prevBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+      nextBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+
+      // Wrap around index safely
+      if (currentPhotoIndex < 0) {
+        currentPhotoIndex = folder.photos.length - 1;
+      } else if (currentPhotoIndex >= folder.photos.length) {
+        currentPhotoIndex = 0;
+      }
+
+      const photo = folder.photos[currentPhotoIndex];
+
+      // Subtle fade transition between photos
+      imgEl.style.opacity = '0.25';
+      setTimeout(() => {
+        imgEl.src = photo.url;
+        imgEl.alt = photo.title;
+        imgEl.style.opacity = '1';
+      }, 110);
+
+      document.getElementById('active-photo-title').textContent = photo.title;
+      document.getElementById('active-photo-caption').textContent = photo.caption;
+      document.getElementById('active-photo-exif').textContent = photo.exif;
+      document.getElementById('viewer-counter').textContent = `${currentPhotoIndex + 1} / ${folder.photos.length}`;
+    }
+
+    function nextPhoto() {
+      const folder = portfolioFolders[currentFolderKey];
+      if (!folder || folder.photos.length === 0) return;
+      currentPhotoIndex++;
+      renderActivePhoto();
+    }
+
+    function prevPhoto() {
+      const folder = portfolioFolders[currentFolderKey];
+      if (!folder || folder.photos.length === 0) return;
+      currentPhotoIndex--;
+      renderActivePhoto();
+    }
+
+    // =========================================================================
+    // CUSTOM PHOTO UPLOAD HANDLER (Persisted in IndexedDB)
+    // =========================================================================
+    function compressImageFile(file) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1600;
+            let width = img.width;
+            let height = img.height;
+            if (width > maxDim || height > maxDim) {
+              if (width > height) {
+                height = Math.round((height * maxDim) / width);
+                width = maxDim;
+              } else {
+                width = Math.round((width * maxDim) / height);
+                height = maxDim;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', 0.86));
+          };
+          img.onerror = () => resolve(e.target.result);
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleUserPhotoUpload(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      const folder = portfolioFolders[currentFolderKey];
+      const hasCustomAlready = folder.photos.some((p) => p.isCustom);
+
+      showToast(`Saving ${files.length} photo${files.length > 1 ? 's' : ''}...`);
+
+      const uploadedItems = [];
+      for (const file of files) {
+        const dataUrl = await compressImageFile(file);
+        const cleanTitle = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+        uploadedItems.push({
+          url: dataUrl,
+          title: cleanTitle || 'Custom Capture',
+          caption: 'Uploaded by big hunner',
+          exif: 'CUSTOM • RAW/JPG',
+          isCustom: true,
+        });
+      }
+
+      if (!hasCustomAlready) {
+        // Replace default stock photos on first custom upload into this folder
+        folder.photos = uploadedItems;
+        currentPhotoIndex = 0;
+      } else {
+        // Append to existing custom photos and jump to the first newly added shot
+        const startIndex = folder.photos.length;
+        folder.photos.push(...uploadedItems);
+        currentPhotoIndex = startIndex;
+      }
+
+      // Always persist photos immediately regardless of lock state
+      await saveAllFoldersToStorage();
+      renderPortfolioFolders();
+      renderActivePhoto();
+      showToast(`Saved ${files.length} photo${files.length > 1 ? 's' : ''} to ${folder.label}`);
+
+      // Reset input so the same file can be re-selected later if desired
+      event.target.value = '';
+    }
+
+    // Custom Non-Blocking Toast Banner
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('hidden');
+        banner.classList.remove('flex');
+      }, 2800);
+    }
+
+    // =========================================================================
+    // KEYBOARD ARROW KEYS & TOUCH SWIPE SUPPORT
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (currentScreen !== 'viewer') return;
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        nextPhoto();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        prevPhoto();
+      } else if (e.key === 'Escape') {
+        goToScreen('folders');
+      }
+    });
+
+    // Touch swipe on the "photos here" box
+    const photoBox = document.getElementById('photos-here-box');
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    photoBox.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    photoBox.addEventListener('touchend', (e) => {
+      touchEndX = e.changedTouches[0].screenX;
+      const deltaX = touchEndX - touchStartX;
+      if (Math.abs(deltaX) > 40) {
+        if (deltaX < 0) {
+          nextPhoto();
+        } else {
+          prevPhoto();
+        }
+      }
+    }, { passive: true });
+
+    // Initialize saved custom folders, locks, photos, and folder badges on load
+    window.addEventListener('DOMContentLoaded', () => {
+      loadCustomFoldersMetadata();
+      loadFolderLocks();
+      renderPortfolioFolders();
+      loadSavedPhotosFromDB();
+    });
+
+    // Ensure all uploaded photos & folder states are flushed before tab/window closes
+    window.addEventListener('beforeunload', () => {
+      saveCustomFoldersMetadata();
+      saveFolderLocks();
+      savePhotosBackupToLocalStorage();
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') {
+        saveAllFoldersToStorage();
+      }
+    });
+
+    // =========================================================================
+    // ONE-CLICK .ZIP PACKAGER (Bundles full HTML + all saved folders & photos)
+    // =========================================================================
+    async function exportPortfolioZip() {
+      if (typeof JSZip === 'undefined') {
+        showToast('ZIP library still loading — try again in a second');
+        return;
+      }
+
+      showToast('Building GitHub-ready flics-by-big-hunner-github.zip...');
+
+      try {
+        const zip = new JSZip();
+
+        // Clone current DOM so the exported index.html includes all current folders, locks, and uploaded photos
+        const docClone = document.documentElement.cloneNode(true);
+
+        // Reset transient UI state in the exported HTML so it opens cleanly on Screen 1
+        const camSec = docClone.querySelector('#screen-camera');
+        const folSec = docClone.querySelector('#screen-folders');
+        const viewSec = docClone.querySelector('#screen-viewer');
+        if (camSec) { camSec.classList.remove('hidden'); camSec.classList.add('flex'); }
+        if (folSec) { folSec.classList.add('hidden'); folSec.classList.remove('flex'); }
+        if (viewSec) { viewSec.classList.add('hidden'); viewSec.classList.remove('flex'); }
+
+        const flashEl = docClone.querySelector('#flash-overlay');
+        if (flashEl) flashEl.classList.remove('flash-active');
+
+        const toastEl = docClone.querySelector('#toast-banner');
+        if (toastEl) { toastEl.classList.add('hidden'); toastEl.classList.remove('flex'); }
+
+        // Embed a snapshot bootstrap script so all custom folders, locks, and uploaded photos load immediately on GitHub Pages
+        const snapshotPayload = JSON.stringify({
+          folders: portfolioFolders,
+          locks: folderLocks,
+        });
+        const bootstrapScript = document.createElement('script');
+        bootstrapScript.textContent = `
+          (function() {
+            try {
+              const bundled = ${snapshotPayload};
+              if (bundled && bundled.folders) {
+                Object.keys(bundled.folders).forEach(function(k) {
+                  portfolioFolders[k] = bundled.folders[k];
+                });
+              }
+              if (bundled && bundled.locks) {
+                Object.assign(folderLocks, bundled.locks);
+              }
+            } catch (e) {}
+          })();
+        `;
+        docClone.querySelector('body').appendChild(bootstrapScript);
+
+        const standaloneHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        zip.file('index.html', standaloneHtml);
+
+        // GitHub Pages configuration file so static assets serve cleanly without Jekyll processing
+        zip.file('.nojekyll', '');
+
+        // Also organize any uploaded photos into clean subfolders inside the ZIP
+        const photosRoot = zip.folder('photos');
+        let exportedImageCount = 0;
+
+        Object.keys(portfolioFolders).forEach((key) => {
+          const folder = portfolioFolders[key];
+          const safeFolderName = folder.label.replace(/[^a-z0-9_\- ]/gi, '_').trim() || key;
+          const subFolder = photosRoot.folder(safeFolderName);
+
+          folder.photos.forEach((photo, idx) => {
+            if (photo.url && photo.url.startsWith('data:image/')) {
+              const parts = photo.url.split(',');
+              const mimeMatch = parts[0].match(/data:image\/([a-zA-Z0-9+.-]+);base64/);
+              const ext = mimeMatch ? (mimeMatch[1] === 'jpeg' ? 'jpg' : mimeMatch[1]) : 'jpg';
+              const safeTitle = (photo.title || `photo_${idx + 1}`).replace(/[^a-z0-9_\- ]/gi, '_').trim();
+              subFolder.file(`${String(idx + 1).padStart(2, '0')}_${safeTitle}.${ext}`, parts[1], { base64: true });
+              exportedImageCount++;
+            }
+          });
+        });
+
+        zip.file(
+          'README.md',
+          `# Flics by big hunner — Photography Portfolio\n\n` +
+          `Interactive 3-screen camera photography portfolio ready for **GitHub Pages**.\n\n` +
+          `## Included Files\n` +
+          `- \`index.html\` — Complete standalone portfolio website (with all folders, lock states, and ${exportedImageCount} uploaded photo(s) embedded).\n` +
+          `- \`.nojekyll\` — Ensures GitHub Pages serves your files directly without Jekyll filtering.\n` +
+          `- \`photos/\` — Organized backup copies of your uploaded photos sorted by folder.\n\n` +
+          `## How to Publish on GitHub Pages\n` +
+          `1. Unzip this folder on your computer.\n` +
+          `2. Create a new public repository on [GitHub](https://github.com/new).\n` +
+          `3. Click **Add file → Upload files**, drag all extracted files (\`index.html\`, \`.nojekyll\`, \`README.md\`, and \`photos/\`) into the repository, and click **Commit changes**.\n` +
+          `4. Go to **Settings → Pages**, set **Branch** to \`main\` (\`/ (root)\`), and click **Save**.\n`
+        );
+
+        const blob = await zip.generateAsync({ type: 'blob' });
+        const downloadUrl = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = downloadUrl;
+        link.download = 'flics-by-big-hunner-github.zip';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(downloadUrl), 4000);
+
+        showToast('Downloaded flics-by-big-hunner-github.zip!');
+      } catch (err) {
+        console.error('ZIP export failed:', err);
+        showToast('Could not build ZIP file — please try again');
+      }
+    }
+  </script>
+
+<script>
+          (function() {
+            try {
+              const bundled = {"folders":{"portrait":{"label":"Portrait Mode","subtitle":"Studio & Natural Portraits","icon":"folder","isCustomFolder":false,"photos":[{"url":"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85","title":"Golden Hour Gaze","caption":"Natural backlight portrait session","exif":"85mm • f/1.4 • 1/800s","isCustom":false},{"url":"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85","title":"Urban Contrast","caption":"Downtown street editorial portrait","exif":"50mm • f/1.8 • 1/400s","isCustom":false},{"url":"https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1200&q=85","title":"Neon Reflections","caption":"After-hours moody studio lighting","exif":"35mm • f/1.4 • 1/160s","isCustom":false},{"url":"https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=85","title":"Monochrome Soul","caption":"High-contrast classic portrait frame","exif":"85mm • f/2.0 • 1/320s","isCustom":false}]},"landscape":{"label":"Landscape Mode","subtitle":"Wide-Angle Horizons & Scenery","icon":"folder","isCustomFolder":false,"photos":[{"url":"https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=85","title":"Yosemite Valley Mist","caption":"Early dawn light breaking over granite cliffs","exif":"24mm • f/8.0 • 1/125s","isCustom":false},{"url":"https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=85","title":"Ridge Above the Clouds","caption":"High-altitude summit panorama at sunset","exif":"16mm • f/11 • 1/60s","isCustom":false},{"url":"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=85","title":"Emerald Pine Fog","caption":"Morning fog drifting through mountain pines","exif":"35mm • f/5.6 • 1/200s","isCustom":false},{"url":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85","title":"Pacific Horizon","caption":"Long exposure coastal tide at dusk","exif":"24mm • f/14 • 2.5s","isCustom":false}]},"vehicles":{"label":"Vehicles","subtitle":"Automotive & Rolling Shots","icon":"folder","isCustomFolder":false,"photos":[{"url":"https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85","title":"Midnight GT","caption":"Low-angle dusk showcase & reflections","exif":"35mm • f/2.0 • 1/250s","isCustom":false},{"url":"https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=85","title":"Trackside Apex","caption":"Crisp afternoon paddock detail shot","exif":"50mm • f/2.8 • 1/1000s","isCustom":false},{"url":"https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85","title":"American Muscle","caption":"Bold curves and golden-hour chrome","exif":"24mm • f/2.8 • 1/640s","isCustom":false},{"url":"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85","title":"Street Spec","caption":"Nighttime garage session under sodium lights","exif":"35mm • f/1.8 • 1/125s","isCustom":false}]}},"locks":{}};
+              if (bundled && bundled.folders) {
+                Object.keys(bundled.folders).forEach(function(k) {
+                  portfolioFolders[k] = bundled.folders[k];
+                });
+              }
+              if (bundled && bundled.locks) {
+                Object.assign(folderLocks, bundled.locks);
+              }
+            } catch (e) {}
+          })();
+        </script></body></html>
