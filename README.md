@@ -3,7 +3,7 @@
 Interactive 3-screen camera photography portfolio ready for **GitHub Pages**.
 
 ## Included Files
-- `index.html` — Complete standalone portfolio website (with all folders, lock states, and 0 uploaded photo(s) embedded).
+- `index.html` — Complete standalone portfolio website (with all folders, lock states, and 19 uploaded photo(s) embedded).
 - `.nojekyll` — Ensures GitHub Pages serves your files directly without Jekyll filtering.
 - `photos/` — Organized backup copies of your uploaded photos sorted by folder.
 
